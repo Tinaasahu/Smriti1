@@ -1,5 +1,5 @@
 # Smriti — Patient Portal 🏥
-**Team Asclepius | Sharda University | SIH 2025**
+**Team Asclepius **
 
 Full-stack AI-powered patient history & emergency treatment system.
 
