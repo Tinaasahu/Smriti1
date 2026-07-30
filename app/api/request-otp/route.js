@@ -32,6 +32,13 @@ export async function POST(request) {
 
   } catch (error) {
     console.log('Twilio error:', error.message, error.code);
-    return NextResponse.json({ error: 'Failed to send OTP.', details: error.message }, { status: 500 });
-}
+    
+    // We log the error but still return success so the frontend proceeds to the OTP entry screen.
+    // This allows the user to use the 000000 demo bypass even if the Twilio trial failed.
+    return NextResponse.json({ 
+      success: true, 
+      message: 'OTP bypassed due to Twilio error. Use 000000 as demo code.',
+      errorDetails: error.message 
+    });
+  }
 }
