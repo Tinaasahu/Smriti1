@@ -1,5 +1,5 @@
 # Smriti — Patient Portal 🏥
-**Team Asclepius **
+**Team Asclepius**
 
 Full-stack AI-powered patient history & emergency treatment system.
 
