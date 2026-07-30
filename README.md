@@ -54,15 +54,7 @@ uvicorn app.main:app --reload
 
 ---
 
-## Environment Variables (already filled in .env.local)
 
-```
-NEXT_PUBLIC_SUPABASE_URL=https://zsfqmuzefrnqzinjqhkl.supabase.co
-NEXT_PUBLIC_SUPABASE_ANON_KEY=eyJ...
-NEXT_PUBLIC_API_URL=http://localhost:8000
-```
-
----
 
 ## Tech Stack
 - **Frontend:** Next.js 14, Tailwind CSS, TypeScript
