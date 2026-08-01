@@ -3,7 +3,18 @@
 > **Team Asclepius | Sharda University | Smart India Hackathon (SIH 2025)**  
 > *A unified, AI-driven healthcare record management system ensuring instant access to patient medical histories, automated clinical AI diagnosis, and seamless doctor-patient collaboration.*
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Next.js_14-000000?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js 14" />
+  <img src="https://img.shields.io/badge/React_18-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React 18" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
+  <img src="https://img.shields.io/badge/Groq_AI-F55036?style=for-the-badge&logo=openai&logoColor=white" alt="Groq AI" />
+  <img src="https://img.shields.io/badge/Twilio_Verify-F22F46?style=for-the-badge&logo=twilio&logoColor=white" alt="Twilio" />
+</p>
+
 ---
+
 
 ## 📌 Executive Summary & Problem Statement
 
